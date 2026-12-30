@@ -31,7 +31,7 @@ def load_rfm_data():
         """
         return pd.read_sql(query,con=engine)
     except Exception:
-        df=pd.reav_csv("Sample - Superstore.csv",encoding="latin1")
+        df=pd.read_csv("Sample - Superstore.csv",encoding="latin1")
         df["Order Date"]=pd.to_datetime(df["Order Date"])
         max_date=df["Order Date"].max()
 
