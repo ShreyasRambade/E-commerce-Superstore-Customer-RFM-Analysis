@@ -38,3 +38,6 @@ An end-to-end data science portfolio project that extracts customer transaction 
    ```bash
    streamlit run app.py
    ```
+
+* **Link of Streamlit app URL**
+https://e-commerce-superstore-customer-rfm-analysis-zel3tpdesbw3qvawx4.streamlit.app
